@@ -1,0 +1,11 @@
+services:
+  kanwoo-backend:
+    container_name: <CONTAINER_NAME>
+    image: "cr.yandex/$CR_REGISTRY/$CR_REPOSITORY:$IMAGE_TAG"
+    restart: always
+    ports:
+      - <HOST_PORT>:<CONTAINER_PORT>
+    environment:
+      - ENVIRONMENT: $ENVIRONMENT 
+    volumes:
+      - <HOST_PATH>:<CONTAINER_PATH>
